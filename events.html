@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverbend Yoga Studio | Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Workshops and Events</h1>
+        <p>Learn, connect, and deepen your practice.</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="events.html">Events</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Monthly Workshops</h2>
+
+            <figure>
+                <img src="yoga-workshop.jpg" alt="Yoga students attending a guided workshop together">
+                <figcaption>
+                    Monthly workshops give students extra time to explore a topic
+                    with supportive instruction.
+                </figcaption>
+            </figure>
+
+            <div class="cards">
+                <article>
+                    <h3>Breath and Balance</h3>
+                    <p>
+                        Practice simple breathing techniques and balance exercises
+                        for different experience levels.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Yoga for Everyday Mobility</h3>
+                    <p>
+                        Learn gentle movements that can support comfortable mobility
+                        during daily activities.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Rest and Reset</h3>
+                    <p>
+                        Explore restorative poses, relaxation, and guided breathing
+                        for stress management.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Guided Breathing Introduction</h2>
+
+            <audio controls>
+                <source src="yoga-breathing.mp3" type="audio/mpeg">
+                <p>
+                    Your browser does not support this audio. Please contact
+                    Riverbend Yoga Studio for a written breathing exercise introduction.
+                </p>
+            </audio>
+        </section>
+
+        <section>
+            <h2>Request a Spot</h2>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Workshop Interest Form</legend>
+
+                    <label for="name">Full name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email address:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="interest">Class or event interest:</label>
+                    <select id="interest" name="interest" required>
+                        <option value="">Choose one</option>
+                        <option value="breath-balance">Breath and Balance</option>
+                        <option value="mobility">Yoga for Everyday Mobility</option>
+                        <option value="rest-reset">Rest and Reset</option>
+                        <option value="beginner-class">Beginner class information</option>
+                    </select>
+
+                    <label for="experience">Experience level:</label>
+                    <select id="experience" name="experience" required>
+                        <option value="">Choose one</option>
+                        <option value="new">New to yoga</option>
+                        <option value="some">Some experience</option>
+                        <option value="regular">Regular practitioner</option>
+                    </select>
+
+                    <p>Preferred contact method:</p>
+
+                    <label>
+                        <input type="radio" name="contact-method" value="email" required>
+                        Email
+                    </label>
+
+                    <label>
+                        <input type="radio" name="contact-method" value="phone">
+                        Phone
+                    </label>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button type="submit">Request Information</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
