@@ -57,7 +57,29 @@
                 </article>
             </div>
         </section>
+<section>
+    <h2>Choose a Workshop</h2>
 
+    <label for="workshop-choice">Select a workshop:</label>
+
+    <select id="workshop-choice">
+        <option value="">Choose a workshop</option>
+        <option value="breath-balance">Breath and Balance</option>
+        <option value="mobility">Yoga for Everyday Mobility</option>
+        <option value="rest-reset">Rest and Reset</option>
+    </select>
+
+    <p id="workshop-description">
+        Select a workshop to see more information.
+    </p>
+
+    <button type="button" id="save-interest">Save My Interest</button>
+
+    <p id="save-message" aria-live="polite"></p>
+
+    <h3>Saved Interests</h3>
+    <ul id="saved-interests"></ul>
+</section>
         <section>
             <h2>Guided Breathing Introduction</h2>
 
@@ -124,5 +146,7 @@
     <footer>
         <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
